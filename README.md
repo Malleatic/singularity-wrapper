@@ -8,5 +8,5 @@
 
 ## Documentation / Документация
 
-* [Specification (English)](./SPECIFICATION.md)
+* [Specification (English)](./SPECIFICATION_ENG.md)
 * [Спецификация (Русский)](./SPECIFICATION_RU.md)
