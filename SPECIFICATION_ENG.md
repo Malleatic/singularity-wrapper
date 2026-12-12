@@ -110,8 +110,13 @@ x{: a} : k = (x : k){: a}
 When dividing an ordinary number `k` by an archival node, the tag inside the buffer changes to the opposite one, and the number `k` itself is divided by the contents of the node (taking into account the external multiplier `x`, if present).
 
 ```text
+При a != 0:
 k : 0{* a} = 0{: (k : a)}
 k : 0{: a} = 0{* (k : a)}
+При a = 0 (схлопывание в один слой без вложенности):
+k : 0{* 0} = 0{: k}
+k : 0{: 0} = 0{* k}
+
 k : x{* a} = 0{: (k : (x * a))}
 k : x{: a} = 0{* (k : (x * a))}
 ```
