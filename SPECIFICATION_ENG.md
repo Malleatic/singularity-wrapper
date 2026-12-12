@@ -25,14 +25,12 @@ a * 0 = 0{* a}
 a : 0 = 0{: a}
 ```
 
-### 2. Axiom of Unpacking (The Opposite Key) and Identity of Absolute Zeros
-To extract a number from the buffer back into ordinary arithmetic, one must apply the operation opposite to the one indicated on the tag inside the brackets. Furthermore, any buffer with zero content is identical to an ordinary zero and acts as a packing operator when interacting with any number `k`.
+### 2. Axiom of Unpacking (The Opposite Key)
+To extract a number from the buffer back into ordinary arithmetic, one must apply the operation opposite to the one indicated on the tag inside the brackets..
 
 ```text
-0{* a} : 0 = a
-0{: a} * 0 = a
-k * 0{* 0} = k * 0{: 0} = 0{* k} = k * 0  (the same applies to x{* 0} and x{: 0})
-k : 0{* 0} = k : 0{: 0} = 0{: k} = k : 0  (the same applies to x{* 0} and x{: 0})
+0{* a} : 0 = a (включая 0{* 0} : 0 = 0)
+0{: a} * 0 = a (включая 0{: 0} * 0 = 0)
 ```
 
 ### 3. Axiom of Carrier and Multiplier
