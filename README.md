@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org)](https://doi.org)
 # Singularity Wrapper (Malleatic)
 
 **Lossless Data-Preserving Singularity Wrapper: An Architecture for Reversible Computations Without Context Loss**
