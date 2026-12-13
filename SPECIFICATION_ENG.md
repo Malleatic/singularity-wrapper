@@ -60,14 +60,18 @@ When dividing two buffers with identical tags, their zero shells cancel out, whe
 x{* a} : y{* b} = (x * a) : (y * b)
 ```
 
-### 6. Axiom of Buffer Stability (Single-Level Archiving Principle)
-In the system, there is only one level of archival buffer for each scale direction. Repeatedly applying the same operation with zero to an already created buffer does not spawn nested layers and does not change the tag:
+### 6. Axiom of Archiving Depth (Buffer Degree)
+The system uses a single container with a numerical depth counter (degree n ≥ 1) placed after the operation tag (0{*n a} or 0{:n a}). Repeatedly applying the same zero operation or multiplying buffers with identical tags does not create nested brackets, but instead increments the degree within a single node:
 
 ```text
-0{* a} * 0 = 0{* a}
-0{: a} : 0 = 0{: a}
-0{* a} * 0{* b} = 0{* (a * b)}
-0{: a} * 0{: b} = 0{: (a * b)}
+a * 0 = 0{*1 a}
+a : 0 = 0{:1 a}
+0{n a} * 0 = 0{(n + 1) a}
+0{:n a} : 0 = 0{:(n + 1) a}
+0{*n a} * 0{m b} = 0{(n + m) (a * b)}
+0{:n a} * 0{:m b} = 0{:(n + m) (a * b)}
+x{*n a} * y{m b} = (x * y){(n + m) (a * b)}
+x{:n a} * y{:m b} = (x * y){:(n + m) (a * b)}
 ```
 
 ### 7. Axiom of General actions
