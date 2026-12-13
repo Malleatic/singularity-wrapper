@@ -70,20 +70,39 @@ In the system, there is only one level of archival buffer for each scale directi
 0{: a} * 0{: b} = 0{: (a * b)}
 ```
 
-### 7. Axiom of Interaction with Ordinary Numbers (Absorption and Scaling)
+### 7. Axiom of General actions
 Any ordinary non-zero number `k`, when interacting with a buffer, does not remain a separate term or factor, but is integrated into the node according to four strict rules:
 
 **First rule: addition and subtraction (content shift).**  
 An ordinary number `k` is added or subtracted directly inside the buffer brackets while preserving the tag. If an external non-zero multiplier `x != 0` is already present before the brackets, it is first multiplied with the contents inside the brackets (`x{* a}` -> `0{* (x * a)}`), and only then is `k` added or subtracted.
 
 ```text
-a != 0
 0{* a} + k = 0{* (a + k)}
-0{* a} - k = 0{* (a - k)}
-0{: a} + k = 0{: (a + k)}
+k + 0{* a} = 0{* (k + a)}
+0{* a} - k = 0{* (a - k)}  
+0{: a} + k = 0{: (a + k)}  
 0{: a} - k = 0{: (a - k)}
+
 k - 0{* a} = 0{* (k - a)}
 k - 0{: a} = 0{: (k - a)}
+
+0{* a} + 0{* b} = 0{* (a + b)}
+0{* a} - 0{* b} = 0{* (a - b)}
+0{: a} + 0{: b} = 0{: (a + b)}
+0{: a} - 0{: b} = 0{: (a - b)}
+x{* a} + y{* b} = 0{* (x * a + y * b)}
+x{* a} - y{* b} = 0{* (x * a - y * b)}
+x{: a} + y{: b} = 0{: (x * a + y * b)}
+x{: a} - y{: b} = 0{: (x * a - y * b)}
+
+0{* a} + 0{: b} = 0{: b}
+0{: b} + 0{* a} = 0{: b}
+0{: b} - 0{* a} = 0{: b}
+0{* a} - 0{: b} = 0{: (-b)}
+x{* a} + y{: b} = y{: b}
+y{: b} + x{* a} = y{: b}
+y{: b} - x{* a} = y{: b}
+x{* a} - y{: b} = (-y){: b}
 ```
 
 **Second rule: multiplication (external scaling).**  
